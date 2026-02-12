@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net\\CrudApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|d:\\.net\\crudapp\\crudapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|solutionrelative:crudapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|d:\\.net\\crudapp\\crudapp\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|solutionrelative:crudapp\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|d:\\.net\\crudapp\\crudapp\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|solutionrelative:crudapp\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|d:\\.net\\crudapp\\crudapp\\migrations\\20260210132807_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|solutionrelative:crudapp\\migrations\\20260210132807_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|d:\\.net\\crudapp\\crudapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03C10F3F-1A14-C584-01DD-270B7DD96590}|CrudApp\\CrudApp.csproj|solutionrelative:crudapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\.Net\\CrudApp\\CrudApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CrudApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\.Net\\CrudApp\\CrudApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CrudApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T15:04:30.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.Net\\CrudApp\\CrudApp\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudApp\\Views\\Students\\Index.cshtml",
+              "ToolTip": "D:\\.Net\\CrudApp\\CrudApp\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "CrudApp\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T15:02:07.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\.Net\\CrudApp\\CrudApp\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "CrudApp\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\.Net\\CrudApp\\CrudApp\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "CrudApp\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:00:41.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260210132807_initial.cs",
+              "DocumentMoniker": "D:\\.Net\\CrudApp\\CrudApp\\Migrations\\20260210132807_initial.cs",
+              "RelativeDocumentMoniker": "CrudApp\\Migrations\\20260210132807_initial.cs",
+              "ToolTip": "D:\\.Net\\CrudApp\\CrudApp\\Migrations\\20260210132807_initial.cs",
+              "RelativeToolTip": "CrudApp\\Migrations\\20260210132807_initial.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:28:07.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.Net\\CrudApp\\CrudApp\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudApp\\appsettings.json",
+              "ToolTip": "D:\\.Net\\CrudApp\\CrudApp\\appsettings.json",
+              "RelativeToolTip": "CrudApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T13:19:02.844Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
